@@ -12,7 +12,7 @@ def divide(a,b):
 
 try:
     a=float(input("first number: "))
-    op=input("choose +,-,*,/")
+    op=input("choose +,-,*,/: ")
     b=float(input("second number: "))
 
     if op=="+":
